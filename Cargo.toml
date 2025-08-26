@@ -1,0 +1,19 @@
+[package]
+name = "burn-memory"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+burn = { path = "../burn/crates/burn", default-features = false, features = ["ndarray", "std"] }
+burn-import = { path = "../burn/crates/burn-import" }
+
+# burn = { version = "0.18", default-features = false, features = ["ndarray"] }
+cap = { version = "0.1.2", features = ["stats"] }
+
+bincode = { version = "2.0.1", features = [
+    "alloc",
+    "serde",
+], default-features = false }
+
+[build-dependencies]
+burn-import = { path = "../burn/crates/burn-import" }
